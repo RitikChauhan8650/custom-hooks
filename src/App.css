@@ -36,3 +36,14 @@
     transform: rotate(360deg);
   }
 }
+
+.intersect {
+  border: 2px solid black;
+  height: 300px;
+  background-color: green;
+  margin-top: 20px;
+  margin-bottom: 40px;
+  max-width: 100px;
+  margin-left: auto;
+  margin-right: auto;
+}
